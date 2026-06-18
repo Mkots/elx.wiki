@@ -13,8 +13,9 @@ refines:
 # Automated Quality Gates and Requirement Traceability
 
 Source:
-[`tech-details/test-tech-stack.md`](../../tech-details/test-tech-stack.md). Tool
-selection is justified by [[ADR-TEST-TRACEABILITY]].
+[`tech-details/test-tech-stack.md`](../../tech-details/test-tech-stack). Tool
+selection is justified by
+[ADR-TEST-TRACEABILITY](../decisions/ADR-TEST-TRACEABILITY).
 
 ## Requirements
 

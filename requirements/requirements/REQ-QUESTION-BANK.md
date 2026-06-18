@@ -16,9 +16,10 @@ depends_on:
 # Offline Question Bank Generation
 
 Cross-cutting preparation block for Stage 0. Sources:
-[`roadmap/00-data-seeding.md`](../../roadmap/00-data-seeding.md),
-[`tech-details/tech-stack.md`](../../tech-details/tech-stack.md). The choice is
-justified by [[ADR-OFFLINE-QUESTION-BANK]].
+[`roadmap/00-data-seeding.md`](../../roadmap/00-data-seeding),
+[`tech-details/tech-stack.md`](../../tech-details/tech-stack). The choice is
+justified by
+[ADR-OFFLINE-QUESTION-BANK](../decisions/ADR-OFFLINE-QUESTION-BANK).
 
 ## Requirements
 

@@ -17,7 +17,7 @@ depends_on:
 # Contextual Spelling Challenge
 
 Optional Stage 4. Source:
-[`roadmap/04-spelling.md`](../../roadmap/04-spelling.md).
+[`roadmap/04-spelling.md`](../../roadmap/04-spelling).
 
 ## Requirements
 
@@ -29,8 +29,8 @@ Optional Stage 4. Source:
 3. **Feedback:** check immediately or accumulate the result until the stage
    ends.
 
-Prepare sentence templates and distractors offline through [[REQ-QUESTION-BANK]]
-and `seed:spelling`.
+Prepare sentence templates and distractors offline through
+[REQ-QUESTION-BANK](REQ-QUESTION-BANK) and `seed:spelling`.
 
 ## Acceptance Criteria
 

@@ -3,7 +3,7 @@
 ## Principle
 
 Operations are designed for the **Deno + SSR/MPA + Deno KV + PostgreSQL**
-architecture described in [tech-stack.md](./tech-stack.md) and for MVP scale:
+architecture described in [tech-stack.md](./tech-stack) and for MVP scale:
 few moving parts and no premature infrastructure as code.
 
 **Hosting is fixed to one DigitalOcean Droplet**, a self-hosted VM with Docker.
@@ -51,11 +51,11 @@ The push and pull request pipeline runs:
 1. `deno fmt --check` for formatting.
 2. `deno lint` for static analysis.
 3. `deno test` and `deno coverage` for unit and integration tests; see
-   [test-tech-stack.md](./test-tech-stack.md).
+   [test-tech-stack.md](./test-tech-stack).
 4. **Playwright E2E** against the running server and Postgres service.
 5. **SARA** (`sara check`) for requirement traceability. Broken links, duplicate
    IDs, cycles, or orphans block the merge. SARA is a single Rust binary without
-   a JRE; see [test-tech-stack.md](./test-tech-stack.md).
+   a JRE; see [test-tech-stack.md](./test-tech-stack).
 6. Build and publish a Docker image to GHCR, tagged with the Git SHA and semver.
 7. Deploy to the selected hosting environment.
 

@@ -17,13 +17,13 @@ depends_on:
 # Meaning Challenge (Definitions)
 
 Optional Stage 5. Source:
-[`roadmap/05-meaning.md`](../../roadmap/05-meaning.md).
+[`roadmap/05-meaning.md`](../../roadmap/05-meaning).
 
 ## Requirements
 
 1. **Definition prompt:** show a short English definition. Retrieve definitions
-   from a dictionary API during `seed:meanings` in [[REQ-QUESTION-BANK]] and
-   only read them at runtime.
+   from a dictionary API during `seed:meanings` in
+   [REQ-QUESTION-BANK](REQ-QUESTION-BANK) and only read them at runtime.
 2. **Word selection:** provide four words with exactly one correct match.
 3. **Difficulty adaptation:** select definitions for the level detected in the
    core Stages 1-2.

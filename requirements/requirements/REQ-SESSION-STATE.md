@@ -15,9 +15,9 @@ depends_on:
 
 # Session State (Deno KV)
 
-Sources: [`tech-details/tech-stack.md`](../../tech-details/tech-stack.md),
-[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack.md).
-Justification: [[ADR-SESSION-STORE]].
+Sources: [`tech-details/tech-stack.md`](../../tech-details/tech-stack),
+[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack).
+Justification: [ADR-SESSION-STORE](../decisions/ADR-SESSION-STORE).
 
 ## Requirements
 
@@ -27,7 +27,8 @@ Justification: [[ADR-SESSION-STORE]].
    under the `sessionId`.
 3. **Persistence:** in the single-instance deployment with Deno KV's SQLite
    backend, place the KV file on a persistent bind mount or volume outside the
-   container so it survives redeployments; see [[REQ-DEPLOYMENT]].
+   container so it survives redeployments; see
+   [REQ-DEPLOYMENT](REQ-DEPLOYMENT).
 
 ## Acceptance Criteria
 

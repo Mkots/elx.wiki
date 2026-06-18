@@ -20,5 +20,5 @@ An optional stage that verifies a deeper understanding of words.
 
 - Maintain a database of synonyms and antonyms.
 - Generate distractors.
-- **Generate the question bank offline** (see [Stage 0](./00-data-seeding.md),
+- **Generate the question bank offline** (see [Stage 0](./00-data-seeding),
   script `seed:synonyms`). Runtime only performs `SELECT` queries.

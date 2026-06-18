@@ -13,7 +13,7 @@ justifies:
 
 The word bank, answers, dictionaries, and history need persistent storage with
 strongly typed queries. Source:
-[`tech-details/tech-stack.md`](../../tech-details/tech-stack.md).
+[`tech-details/tech-stack.md`](../../tech-details/tech-stack).
 
 ## Decision
 

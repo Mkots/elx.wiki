@@ -6,9 +6,9 @@ Architecture, infrastructure, and tooling documentation for the ELX project.
 
 | Document                              | Description                                                              |
 | ------------------------------------- | ------------------------------------------------------------------------ |
-| [Technology Stack](tech-stack.md)     | Core architecture: Deno + Hono SSR/MPA, Deno KV, PostgreSQL, Drizzle ORM |
-| [Operations Stack](ops-tech-stack.md) | Deployment, CI/CD, hosting, Docker Compose, observability                |
-| [Test Stack](test-tech-stack.md)      | Testing pyramid: deno test, Playwright E2E, SARA traceability            |
+| [Technology Stack](tech-stack)     | Core architecture: Deno + Hono SSR/MPA, Deno KV, PostgreSQL, Drizzle ORM |
+| [Operations Stack](ops-tech-stack) | Deployment, CI/CD, hosting, Docker Compose, observability                |
+| [Test Stack](test-tech-stack)      | Testing pyramid: deno test, Playwright E2E, SARA traceability            |
 
 ## Architecture Summary
 

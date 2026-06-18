@@ -69,8 +69,8 @@ Architecture, infrastructure, and tooling:
 
 - [Technology Stack](tech-details/tech-stack) — runtime, framework, database,
   ORM
-- [Operations Stack](tech-details/ops-tech-stack) — deployment, CI/CD, hosting,
-  observability
+- [Operations Stack](tech-details/ops-tech-stack) — deployment, CI/CD,
+  hosting, observability
 - [Test Stack](tech-details/test-tech-stack) — testing pyramid and SARA
   traceability
 

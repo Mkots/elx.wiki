@@ -16,8 +16,9 @@ depends_on:
 # Observability
 
 Source:
-[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack.md). The
-minimum sufficient MVP stack is justified by [[ADR-HOSTING]].
+[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack). The
+minimum sufficient MVP stack is justified by
+[ADR-HOSTING](../decisions/ADR-HOSTING).
 
 ## Requirements
 

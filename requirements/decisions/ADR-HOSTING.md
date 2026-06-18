@@ -14,7 +14,7 @@ justifies:
 ## Context
 
 The MVP needs minimal cost and as few moving parts as possible. Source:
-[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack.md).
+[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack).
 
 ## Decision
 

@@ -18,5 +18,5 @@ Test spelling skills and the ability to distinguish similar words in context.
 
 - Store sentence templates with metadata for the correct word and similar
   distractors.
-- **Generate the question bank offline** (see [Stage 0](./00-data-seeding.md),
+- **Generate the question bank offline** (see [Stage 0](./00-data-seeding),
   script `seed:spelling`). Runtime only performs `SELECT` queries.

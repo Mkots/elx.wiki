@@ -14,7 +14,7 @@ justifies:
 
 The scored vocabulary test needs simplicity and protection against client-side
 tampering. Source:
-[`tech-details/tech-stack.md`](../../tech-details/tech-stack.md).
+[`tech-details/tech-stack.md`](../../tech-details/tech-stack).
 
 ## Decision
 

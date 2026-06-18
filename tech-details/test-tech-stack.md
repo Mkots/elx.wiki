@@ -3,7 +3,7 @@
 ## Principle
 
 The test stack follows the **Deno + SSR/MPA** architecture described in
-[tech-stack.md](./tech-stack.md) instead of copying SPA/Node conventions. The
+[tech-stack.md](./tech-stack) instead of copying SPA/Node conventions. The
 main consequences are:
 
 - There is almost no client-side JavaScript, so client mock servers and

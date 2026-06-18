@@ -17,8 +17,9 @@ depends_on:
 # Verification and Scoring
 
 Stage 2. Source:
-[`roadmap/02-scoring-verification.md`](../../roadmap/02-scoring-verification.md).
-Server-side scoring is justified by [[ADR-SSR-ARCHITECTURE]].
+[`roadmap/02-scoring-verification.md`](../../roadmap/02-scoring-verification).
+Server-side scoring is justified by
+[ADR-SSR-ARCHITECTURE](../decisions/ADR-SSR-ARCHITECTURE).
 
 ## Requirements
 

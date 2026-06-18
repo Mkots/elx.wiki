@@ -16,8 +16,9 @@ depends_on:
 # Database Backups
 
 Source:
-[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack.md). The
-decision not to use a managed database is justified by [[ADR-HOSTING]].
+[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack). The
+decision not to use a managed database is justified by
+[ADR-HOSTING](../decisions/ADR-HOSTING).
 
 ## Requirements
 

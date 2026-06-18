@@ -7,10 +7,10 @@ to one or more requirements via the `verifies` relation.
 
 | ID                                        | Name                                      | Verifies                        | Code                       |
 | ----------------------------------------- | ----------------------------------------- | ------------------------------- | -------------------------- |
-| [VER-SEED-WORDS](VER-SEED-WORDS.md)       | seed:words quality and idempotency        | REQ-QUESTION-BANK               | `scripts/seed_words.ts`    |
-| [VER-SEED-SYNONYMS](VER-SEED-SYNONYMS.md) | seed:synonyms distractors and idempotency | REQ-QUESTION-BANK               | `scripts/seed_synonyms.ts` |
-| [VER-SEED-SPELLING](VER-SEED-SPELLING.md) | seed:spelling sentences and distractors   | REQ-SPELLING, REQ-QUESTION-BANK | `scripts/seed_spelling.ts` |
-| [VER-SEED-MEANINGS](VER-SEED-MEANINGS.md) | seed:meanings definitions and distractors | REQ-MEANING, REQ-QUESTION-BANK  | `scripts/seed_meanings.ts` |
+| [VER-SEED-WORDS](VER-SEED-WORDS)       | seed:words quality and idempotency        | REQ-QUESTION-BANK               | `scripts/seed_words.ts`    |
+| [VER-SEED-SYNONYMS](VER-SEED-SYNONYMS) | seed:synonyms distractors and idempotency | REQ-QUESTION-BANK               | `scripts/seed_synonyms.ts` |
+| [VER-SEED-SPELLING](VER-SEED-SPELLING) | seed:spelling sentences and distractors   | REQ-SPELLING, REQ-QUESTION-BANK | `scripts/seed_spelling.ts` |
+| [VER-SEED-MEANINGS](VER-SEED-MEANINGS) | seed:meanings definitions and distractors | REQ-MEANING, REQ-QUESTION-BANK  | `scripts/seed_meanings.ts` |
 
 ## Coverage Status
 

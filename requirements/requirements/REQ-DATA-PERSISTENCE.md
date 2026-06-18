@@ -15,9 +15,10 @@ depends_on:
 
 # Persistent Data Storage (PostgreSQL + Drizzle)
 
-Sources: [`tech-details/tech-stack.md`](../../tech-details/tech-stack.md),
-[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack.md).
-Justification: [[ADR-DATABASE]] and [[ADR-OFFLINE-QUESTION-BANK]].
+Sources: [`tech-details/tech-stack.md`](../../tech-details/tech-stack),
+[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack).
+Justification: [ADR-DATABASE](../decisions/ADR-DATABASE) and
+[ADR-OFFLINE-QUESTION-BANK](../decisions/ADR-OFFLINE-QUESTION-BANK).
 
 ## Requirements
 
@@ -25,7 +26,8 @@ Justification: [[ADR-DATABASE]] and [[ADR-OFFLINE-QUESTION-BANK]].
    correct answers, distractors, synonym and antonym dictionaries, definitions,
    context sentences, and test history.
 2. **Runtime reads:** the user request path performs only `SELECT` queries.
-   Seeders in [[REQ-QUESTION-BANK]] and test history recording perform writes.
+   Seeders in [REQ-QUESTION-BANK](REQ-QUESTION-BANK) and test history
+   recording perform writes.
 3. **Migrations:** run Drizzle Kit `generate` and `migrate` as a separate
    release step, not during application startup.
 

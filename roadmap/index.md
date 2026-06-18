@@ -7,13 +7,13 @@ stages. Each stage builds on the previous one.
 
 | Stage                           | Name                        | Status      |
 | ------------------------------- | --------------------------- | ----------- |
-| [0](00-data-seeding.md)         | Offline Database Seeding    | Implemented |
-| [1](01-lextale-core.md)         | Core LexTALE Word Selection | Implemented |
-| [2](02-scoring-verification.md) | Verification and Scoring    | Implemented |
-| [3](03-synonyms-antonyms.md)    | Synonyms and Antonyms       | Implemented |
-| [4](04-spelling.md)             | Contextual Spelling         | Implemented |
-| [5](05-meaning.md)              | Meaning (Definitions)       | Implemented |
-| [6](06-semantic-usage.md)       | Semantic Usage              | Deferred    |
+| [0](00-data-seeding)         | Offline Database Seeding    | Implemented |
+| [1](01-lextale-core)         | Core LexTALE Word Selection | Implemented |
+| [2](02-scoring-verification) | Verification and Scoring    | Implemented |
+| [3](03-synonyms-antonyms)    | Synonyms and Antonyms       | Implemented |
+| [4](04-spelling)             | Contextual Spelling         | Implemented |
+| [5](05-meaning)              | Meaning (Definitions)       | Implemented |
+| [6](06-semantic-usage)       | Semantic Usage              | Deferred    |
 
 ## Stage Dependencies
 

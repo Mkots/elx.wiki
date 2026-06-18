@@ -13,8 +13,8 @@ justifies:
 
 Test progress, including selected words and partial scores, must be stored
 temporarily and associated with a session. Sources:
-[`tech-details/tech-stack.md`](../../tech-details/tech-stack.md),
-[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack.md).
+[`tech-details/tech-stack.md`](../../tech-details/tech-stack),
+[`tech-details/ops-tech-stack.md`](../../tech-details/ops-tech-stack).
 
 ## Decision
 

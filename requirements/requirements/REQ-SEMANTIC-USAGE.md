@@ -19,7 +19,7 @@ depends_on:
 > semantic distractors automatically. Work is frozen until a viable approach is
 > found. ML tools such as word embeddings, Transformers.js, and `pgvector` will
 > be reconsidered only if work resumes. Source:
-> [`roadmap/06-semantic-usage.md`](../../roadmap/06-semantic-usage.md).
+> [`roadmap/06-semantic-usage.md`](../../roadmap/06-semantic-usage).
 
 ## Idea
 
@@ -33,4 +33,4 @@ best semantically. Select options by meaning rather than sound, such as
 - No validation that each sentence has one unambiguous correct answer.
 
 > Excluded from mandatory coverage because `status: deferred`; see
-> [[REQ-QUALITY-GATES]].
+> [REQ-QUALITY-GATES](REQ-QUALITY-GATES).

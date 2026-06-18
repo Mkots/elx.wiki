@@ -16,6 +16,6 @@ Test the user's understanding of word definitions.
 ## Technical Details
 
 - Store a static definition bank in PostgreSQL.
-- **Generate the question bank offline** (see [Stage 0](./00-data-seeding.md),
+- **Generate the question bank offline** (see [Stage 0](./00-data-seeding),
   script `seed:meanings`): retrieve definitions from a dictionary API during
   seeding, not at runtime. Runtime only performs `SELECT` queries.

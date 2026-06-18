@@ -16,7 +16,7 @@ supersedes:
 The Deno + SSR/MPA architecture has almost no client-side JavaScript; logic and
 rendering live on the server. It needs fast tests and lightweight requirement
 traceability without heavy dependencies. Source:
-[`tech-details/test-tech-stack.md`](../../tech-details/test-tech-stack.md).
+[`tech-details/test-tech-stack.md`](../../tech-details/test-tech-stack).
 
 ## Decision
 
@@ -34,7 +34,7 @@ traceability without heavy dependencies. Source:
 
 OFT requires a JRE and is too heavy. SARA is a single Rust binary with no
 runtime dependencies and works with ordinary Markdown files. It supersedes
-[[ADR-OFT-TRACEABILITY]].
+[ADR-OFT-TRACEABILITY](ADR-OFT-TRACEABILITY).
 
 ## Consequences
 

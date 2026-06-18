@@ -12,7 +12,7 @@ justifies:
 ## Context
 
 A requirements-to-design-to-code-to-tests traceability matrix is needed. Source:
-[`tech-details/test-tech-stack.md`](../../tech-details/test-tech-stack.md).
+[`tech-details/test-tech-stack.md`](../../tech-details/test-tech-stack).
 
 ## Original Decision
 
@@ -22,4 +22,4 @@ Use **OpenFastTrace (OFT)** with `req~name~rev` tags in Markdown and
 ## Why It Was Superseded
 
 OFT is a Java CLI and **requires a JRE**, which is too heavy for this project.
-SARA replaces it; see [[ADR-TEST-TRACEABILITY]].
+SARA replaces it; see [ADR-TEST-TRACEABILITY](ADR-TEST-TRACEABILITY).

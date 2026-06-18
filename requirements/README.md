@@ -4,7 +4,7 @@ Requirements are managed with [SARA](https://github.com/cledouarec/sara), a Rust
 CLI that stores requirements as Markdown files with YAML frontmatter and builds
 a traceability graph. It replaces the previously considered OpenFastTrace, which
 required a JRE and was too heavy; see
-[`decisions/ADR-TEST-TRACEABILITY.md`](decisions/ADR-TEST-TRACEABILITY.md).
+[`decisions/ADR-TEST-TRACEABILITY.md`](decisions/ADR-TEST-TRACEABILITY).
 
 ## Structure
 
@@ -54,11 +54,11 @@ cargo install --git https://github.com/cledouarec/sara sara-cli # requires rustc
 
 In CI, `sara check` blocks merges when requirements are uncovered or links are
 broken; see
-[`requirements/REQ-QUALITY-GATES.md`](requirements/REQ-QUALITY-GATES.md).
+[`requirements/REQ-QUALITY-GATES.md`](requirements/REQ-QUALITY-GATES).
 
 ## Test Coverage
 
 Coverage is represented by `verification` items related to requirements through
 `verifies`, created as tests are written. Requirements with `status: deferred`,
-such as [`REQ-SEMANTIC-USAGE`](requirements/REQ-SEMANTIC-USAGE.md), are excluded
+such as [`REQ-SEMANTIC-USAGE`](requirements/REQ-SEMANTIC-USAGE), are excluded
 from mandatory coverage.

@@ -6,7 +6,7 @@ Top-level product definitions that requirements refine.
 
 | ID                            | Name                    | Description                                                         |
 | ----------------------------- | ----------------------- | ------------------------------------------------------------------- |
-| [SOL-LEXTALE](SOL-LEXTALE.md) | LexTALE vocabulary test | Web application assessing English vocabulary via the LexTALE method |
+| [SOL-LEXTALE](SOL-LEXTALE) | LexTALE vocabulary test | Web application assessing English vocabulary via the LexTALE method |
 
 ## Scope
 

@@ -15,7 +15,7 @@ justifies:
 Questions, distractors, and definitions can come from external APIs such as
 Datamuse and dictionary services. Calling them at runtime adds latency,
 flakiness, and dependence on third-party availability. Source:
-[`tech-details/tech-stack.md`](../../tech-details/tech-stack.md).
+[`tech-details/tech-stack.md`](../../tech-details/tech-stack).
 
 ## Decision
 
