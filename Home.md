@@ -14,15 +14,15 @@ offline-generated question bank (PostgreSQL), minimal client JavaScript.
 
 ## Quick Start
 
-- [Project Idea](idea) — what ELX does and how it works
-- [Technology Stack](tech-details/tech-stack) — Deno + Hono + PostgreSQL
+- [Project Idea](Project-Idea) — what ELX does and how it works
+- [Technology Stack](Technology-Stack) — Deno + Hono + PostgreSQL
   architecture
-- [Requirements Index](requirements/README) — SARA-managed requirements with
+- [Requirements Index](Requirements-SARA) — SARA-managed requirements with
   traceability
 
 ## Documentation
 
-### [Roadmap](roadmap/index)
+### [Roadmap](Roadmap)
 
 Development milestones organized as sequential stages:
 
@@ -36,7 +36,7 @@ Development milestones organized as sequential stages:
 | 5     | Meaning (Definitions)       | Implemented |
 | 6     | Semantic Usage              | Deferred    |
 
-### [Requirements](requirements/requirements/index)
+### [Requirements](Requirements)
 
 System requirements managed by SARA, organized by category:
 
@@ -46,32 +46,32 @@ System requirements managed by SARA, organized by category:
 - **Data & Infrastructure** — question bank, persistence, deployment, backups,
   observability
 
-### [Architecture Decisions](requirements/decisions/index)
+### [Architecture Decisions](Decisions)
 
 Key decisions including database (PostgreSQL + Drizzle), hosting (DO Droplet +
 Docker Compose), session store (Deno KV), and architecture (SSR/MPA instead of
 SPA).
 
-### [Solutions](requirements/solutions/index)
+### [Solutions](Solutions)
 
 Top-level product definitions —
-[SOL-LEXTALE](requirements/solutions/SOL-LEXTALE) covers the full vocabulary
+[SOL-LEXTALE](SOL-LEXTALE) covers the full vocabulary
 test scope.
 
-### [Verifications](requirements/verifications/index)
+### [Verifications](Verifications)
 
 Test coverage mapping seeder scripts to requirements via the `verifies`
 relation.
 
-### [Technical Details](tech-details/index)
+### [Technical Details](Technical-Details)
 
 Architecture, infrastructure, and tooling:
 
-- [Technology Stack](tech-details/tech-stack) — runtime, framework, database,
+- [Technology Stack](Technology-Stack) — runtime, framework, database,
   ORM
-- [Operations Stack](tech-details/ops-tech-stack) — deployment, CI/CD,
+- [Operations Stack](Operations-Stack) — deployment, CI/CD,
   hosting, observability
-- [Test Stack](tech-details/test-tech-stack) — testing pyramid and SARA
+- [Test Stack](Test-Stack) — testing pyramid and SARA
   traceability
 
 ## Requirements Model
@@ -95,3 +95,7 @@ sara report coverage          # requirement coverage
 sara report matrix            # traceability matrix
 sara query REQ-WORD-SELECTION # item relations
 ```
+
+---
+
+Source: [`docs/Home.md`](https://github.com/Mkots/elx/blob/37b4d939fe0e8853c7fb6b5082ceadcaf11ee146/docs/Home.md)

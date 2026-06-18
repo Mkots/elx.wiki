@@ -1,0 +1,31 @@
+# Session Storage: Deno KV
+
+## Metadata
+
+- ID: `ADR-SESSION-STORE`
+- Type: `decision`
+- Status: `accepted`
+- Justifies: [REQ-SESSION-STATE](REQ-SESSION-STATE)
+
+## Context
+
+Test progress, including selected words and partial scores, must be stored
+temporarily and associated with a session. Sources:
+[`tech-details/tech-stack.md`](Technology-Stack),
+[`tech-details/ops-tech-stack.md`](Operations-Stack).
+
+## Decision
+
+Use built-in **Deno KV**, backed by local SQLite in the single deployed
+instance. Store the KV file on a persistent path that survives redeployments.
+
+## Consequences
+
+- **+** No additional infrastructure, native runtime support, and a good fit for
+  ephemeral session state.
+- **-** Sessions cannot scale horizontally. Moving beyond one instance will
+  require a separate KV backend, which is deliberately deferred for the MVP.
+
+---
+
+Source: [`docs/requirements/decisions/ADR-SESSION-STORE.md`](https://github.com/Mkots/elx/blob/37b4d939fe0e8853c7fb6b5082ceadcaf11ee146/docs/requirements/decisions/ADR-SESSION-STORE.md)

@@ -1,0 +1,45 @@
+# Verification: seed:synonyms
+
+## Metadata
+
+- ID: `VER-SEED-SYNONYMS`
+- Type: `verification`
+- Verifies: [REQ-QUESTION-BANK](REQ-QUESTION-BANK)
+
+Covers the `seed:synonyms` seeder against
+[REQ-QUESTION-BANK](REQ-QUESTION-BANK) (offline Datamuse
+sourcing, one unambiguous answer with distractors, and idempotency). The runtime
+challenge it feeds is specified by
+[REQ-SYNONYMS-ANTONYMS](REQ-SYNONYMS-ANTONYMS).
+
+## Code under verification
+
+- `scripts/seed_synonyms.ts` — fetches synonyms/antonyms from the Datamuse API
+  for the canonical LexTALE words, stores one correct target plus at least three
+  real-word distractors per challenge, and rebuilds the table transactionally so
+  repeated runs are idempotent.
+
+## Tests
+
+- `tests/seed_synonyms_test.ts` (`deno test`), exercising the pure helpers
+  without network or database access:
+  - `isUsableWord` rejects phrases, hyphens, casing, and out-of-range lengths;
+  - `frequencyFromTags` parses the Datamuse `md=f` metadata;
+  - `difficultyFromFrequency` maps frequency onto the 1–5 scale;
+  - `pickDistractors` returns the requested count of distinct ids from the pool,
+    is deterministic under a seeded RNG, and caps at the pool size.
+
+## Requirement coverage
+
+- _Seeder-only data sources_ — Datamuse calls live in the seeder, never on the
+  request path.
+- _Pre-write validation_ / _"one unambiguous correct answer"_ — single-word
+  filtering, plus the `MIN_DISTRACTORS` distractor count drawn from real words
+  excluding the prompt, the answer, and the prompt's other synonyms/antonyms.
+- _Idempotency_ — challenges are rebuilt via a `delete` + `insert` transaction;
+  imported target words upsert with `onConflictDoNothing`, verified end-to-end
+  by two consecutive runs producing the same challenge count.
+
+---
+
+Source: [`docs/requirements/verifications/VER-SEED-SYNONYMS.md`](https://github.com/Mkots/elx/blob/37b4d939fe0e8853c7fb6b5082ceadcaf11ee146/docs/requirements/verifications/VER-SEED-SYNONYMS.md)
