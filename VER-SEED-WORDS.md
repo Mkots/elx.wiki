@@ -34,4 +34,4 @@ and idempotency).
 
 ---
 
-Source: [`docs/requirements/verifications/VER-SEED-WORDS.md`](https://github.com/Mkots/elx/blob/37b4d939fe0e8853c7fb6b5082ceadcaf11ee146/docs/requirements/verifications/VER-SEED-WORDS.md)
+Source: [`docs/requirements/verifications/VER-SEED-WORDS.md`](https://github.com/Mkots/elx/blob/4ab0205b327d4d3ef9fc5fee9cece951bf4b57b0/docs/requirements/verifications/VER-SEED-WORDS.md)

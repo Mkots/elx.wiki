@@ -30,4 +30,4 @@ Justification: [ADR-SESSION-STORE](ADR-SESSION-STORE).
 
 ---
 
-Source: [`docs/requirements/requirements/REQ-SESSION-STATE.md`](https://github.com/Mkots/elx/blob/37b4d939fe0e8853c7fb6b5082ceadcaf11ee146/docs/requirements/requirements/REQ-SESSION-STATE.md)
+Source: [`docs/requirements/requirements/REQ-SESSION-STATE.md`](https://github.com/Mkots/elx/blob/4ab0205b327d4d3ef9fc5fee9cece951bf4b57b0/docs/requirements/requirements/REQ-SESSION-STATE.md)

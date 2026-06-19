@@ -28,4 +28,4 @@ Optional Stage 3. Source:
 
 ---
 
-Source: [`docs/requirements/requirements/REQ-SYNONYMS-ANTONYMS.md`](https://github.com/Mkots/elx/blob/37b4d939fe0e8853c7fb6b5082ceadcaf11ee146/docs/requirements/requirements/REQ-SYNONYMS-ANTONYMS.md)
+Source: [`docs/requirements/requirements/REQ-SYNONYMS-ANTONYMS.md`](https://github.com/Mkots/elx/blob/4ab0205b327d4d3ef9fc5fee9cece951bf4b57b0/docs/requirements/requirements/REQ-SYNONYMS-ANTONYMS.md)

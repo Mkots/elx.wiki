@@ -23,4 +23,4 @@ Implement the first stage of vocabulary testing using the LexTALE method.
 
 ---
 
-Source: [`docs/roadmap/01-lextale-core.md`](https://github.com/Mkots/elx/blob/37b4d939fe0e8853c7fb6b5082ceadcaf11ee146/docs/roadmap/01-lextale-core.md)
+Source: [`docs/roadmap/01-lextale-core.md`](https://github.com/Mkots/elx/blob/4ab0205b327d4d3ef9fc5fee9cece951bf4b57b0/docs/roadmap/01-lextale-core.md)
