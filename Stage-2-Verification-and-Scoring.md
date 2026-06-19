@@ -23,4 +23,4 @@ Verify the user's responses and calculate the final score.
 
 ---
 
-Source: [`docs/roadmap/02-scoring-verification.md`](https://github.com/Mkots/elx/blob/4ab0205b327d4d3ef9fc5fee9cece951bf4b57b0/docs/roadmap/02-scoring-verification.md)
+Source: [`docs/roadmap/02-scoring-verification.md`](https://github.com/Mkots/elx/blob/15adaf0d4fbe6a0a9804cfe68fc9f7b18958a13e/docs/roadmap/02-scoring-verification.md)

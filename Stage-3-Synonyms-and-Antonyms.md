@@ -25,4 +25,4 @@ An optional stage that verifies a deeper understanding of words.
 
 ---
 
-Source: [`docs/roadmap/03-synonyms-antonyms.md`](https://github.com/Mkots/elx/blob/4ab0205b327d4d3ef9fc5fee9cece951bf4b57b0/docs/roadmap/03-synonyms-antonyms.md)
+Source: [`docs/roadmap/03-synonyms-antonyms.md`](https://github.com/Mkots/elx/blob/15adaf0d4fbe6a0a9804cfe68fc9f7b18958a13e/docs/roadmap/03-synonyms-antonyms.md)

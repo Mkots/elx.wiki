@@ -31,4 +31,4 @@ best semantically. Select options by meaning rather than sound, such as
 
 ---
 
-Source: [`docs/requirements/requirements/REQ-SEMANTIC-USAGE.md`](https://github.com/Mkots/elx/blob/4ab0205b327d4d3ef9fc5fee9cece951bf4b57b0/docs/requirements/requirements/REQ-SEMANTIC-USAGE.md)
+Source: [`docs/requirements/requirements/REQ-SEMANTIC-USAGE.md`](https://github.com/Mkots/elx/blob/15adaf0d4fbe6a0a9804cfe68fc9f7b18958a13e/docs/requirements/requirements/REQ-SEMANTIC-USAGE.md)
