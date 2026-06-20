@@ -124,4 +124,4 @@ The mapping configuration:
 
 ---
 
-Source: [`docs/import-config.md`](https://github.com/Mkots/elx/blob/781d063c901250d4e6578ade354435392145e3d3/docs/import-config.md)
+Source: [`docs/import-config.md`](https://github.com/Mkots/elx/blob/80f369b281e2346f7a82aa11fa4b872aab4f7baf/docs/import-config.md)
