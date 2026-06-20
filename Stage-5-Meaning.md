@@ -22,4 +22,4 @@ Test the user's understanding of word definitions.
 
 ---
 
-Source: [`docs/roadmap/05-meaning.md`](https://github.com/Mkots/elx/blob/7913c19b61f596acef9c8040df9bf7ba726dcdf3/docs/roadmap/05-meaning.md)
+Source: [`docs/roadmap/05-meaning.md`](https://github.com/Mkots/elx/blob/781d063c901250d4e6578ade354435392145e3d3/docs/roadmap/05-meaning.md)

@@ -17,6 +17,8 @@ offline-generated question bank (PostgreSQL), minimal client JavaScript.
 - [Project Idea](Project-Idea) — what ELX does and how it works
 - [Technology Stack](Technology-Stack) — Deno + Hono + PostgreSQL
   architecture
+- [Word Import Configuration](Word-Import-Mapping-Configuration) — mapping configuration guide
+  for importing words
 - [Requirements Index](Requirements-SARA) — SARA-managed requirements with
   traceability
 
@@ -98,4 +100,4 @@ sara query REQ-WORD-SELECTION # item relations
 
 ---
 
-Source: [`docs/Home.md`](https://github.com/Mkots/elx/blob/7913c19b61f596acef9c8040df9bf7ba726dcdf3/docs/Home.md)
+Source: [`docs/Home.md`](https://github.com/Mkots/elx/blob/781d063c901250d4e6578ade354435392145e3d3/docs/Home.md)
