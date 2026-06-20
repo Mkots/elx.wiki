@@ -31,4 +31,4 @@ Stage 1. Source:
 
 ---
 
-Source: [`docs/requirements/requirements/REQ-WORD-SELECTION.md`](https://github.com/Mkots/elx/blob/243fc8539790d791fd416ffd9335c557f22ab282/docs/requirements/requirements/REQ-WORD-SELECTION.md)
+Source: [`docs/requirements/requirements/REQ-WORD-SELECTION.md`](https://github.com/Mkots/elx/blob/4903a120be362d8d03bee0bad7fbe98323806987/docs/requirements/requirements/REQ-WORD-SELECTION.md)
