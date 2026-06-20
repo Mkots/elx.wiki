@@ -163,4 +163,4 @@ The push and pull request pipeline runs:
 
 ---
 
-Source: [`docs/tech-details/ops-tech-stack.md`](https://github.com/Mkots/elx/blob/4903a120be362d8d03bee0bad7fbe98323806987/docs/tech-details/ops-tech-stack.md)
+Source: [`docs/tech-details/ops-tech-stack.md`](https://github.com/Mkots/elx/blob/4e0cf7db21dc21cb04bc784f288474bf92b255fe/docs/tech-details/ops-tech-stack.md)

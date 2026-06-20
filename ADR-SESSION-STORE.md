@@ -28,4 +28,4 @@ instance. Store the KV file on a persistent path that survives redeployments.
 
 ---
 
-Source: [`docs/requirements/decisions/ADR-SESSION-STORE.md`](https://github.com/Mkots/elx/blob/4903a120be362d8d03bee0bad7fbe98323806987/docs/requirements/decisions/ADR-SESSION-STORE.md)
+Source: [`docs/requirements/decisions/ADR-SESSION-STORE.md`](https://github.com/Mkots/elx/blob/4e0cf7db21dc21cb04bc784f288474bf92b255fe/docs/requirements/decisions/ADR-SESSION-STORE.md)
