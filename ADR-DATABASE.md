@@ -27,4 +27,4 @@ Kit and apply them as a separate release step.
 
 ---
 
-Source: [`docs/requirements/decisions/ADR-DATABASE.md`](https://github.com/Mkots/elx/blob/15adaf0d4fbe6a0a9804cfe68fc9f7b18958a13e/docs/requirements/decisions/ADR-DATABASE.md)
+Source: [`docs/requirements/decisions/ADR-DATABASE.md`](https://github.com/Mkots/elx/blob/7913c19b61f596acef9c8040df9bf7ba726dcdf3/docs/requirements/decisions/ADR-DATABASE.md)

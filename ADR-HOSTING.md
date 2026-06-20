@@ -36,4 +36,4 @@ external uptime monitor for observability.
 
 ---
 
-Source: [`docs/requirements/decisions/ADR-HOSTING.md`](https://github.com/Mkots/elx/blob/15adaf0d4fbe6a0a9804cfe68fc9f7b18958a13e/docs/requirements/decisions/ADR-HOSTING.md)
+Source: [`docs/requirements/decisions/ADR-HOSTING.md`](https://github.com/Mkots/elx/blob/7913c19b61f596acef9c8040df9bf7ba726dcdf3/docs/requirements/decisions/ADR-HOSTING.md)

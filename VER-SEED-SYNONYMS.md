@@ -42,4 +42,4 @@ challenge it feeds is specified by
 
 ---
 
-Source: [`docs/requirements/verifications/VER-SEED-SYNONYMS.md`](https://github.com/Mkots/elx/blob/15adaf0d4fbe6a0a9804cfe68fc9f7b18958a13e/docs/requirements/verifications/VER-SEED-SYNONYMS.md)
+Source: [`docs/requirements/verifications/VER-SEED-SYNONYMS.md`](https://github.com/Mkots/elx/blob/7913c19b61f596acef9c8040df9bf7ba726dcdf3/docs/requirements/verifications/VER-SEED-SYNONYMS.md)

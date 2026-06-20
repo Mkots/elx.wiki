@@ -33,7 +33,8 @@ Markdown file with YAML frontmatter, managed by [SARA](Requirements-SARA).
 | [REQ-BACKUPS](REQ-BACKUPS)                   | Database backups                               | accepted |
 | [REQ-OBSERVABILITY](REQ-OBSERVABILITY)       | Observability                                  | accepted |
 | [REQ-QUALITY-GATES](REQ-QUALITY-GATES)       | Automated quality gates and traceability       | accepted |
+| [REQ-ADMIN-PANEL](REQ-ADMIN-PANEL)           | Admin panel and content management             | accepted |
 
 ---
 
-Source: [`docs/requirements/requirements/index.md`](https://github.com/Mkots/elx/blob/15adaf0d4fbe6a0a9804cfe68fc9f7b18958a13e/docs/requirements/requirements/index.md)
+Source: [`docs/requirements/requirements/index.md`](https://github.com/Mkots/elx/blob/7913c19b61f596acef9c8040df9bf7ba726dcdf3/docs/requirements/requirements/index.md)
