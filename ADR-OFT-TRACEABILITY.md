@@ -24,4 +24,4 @@ SARA replaces it; see [ADR-TEST-TRACEABILITY](ADR-TEST-TRACEABILITY).
 
 ---
 
-Source: [`docs/requirements/decisions/ADR-OFT-TRACEABILITY.md`](https://github.com/Mkots/elx/blob/4e0cf7db21dc21cb04bc784f288474bf92b255fe/docs/requirements/decisions/ADR-OFT-TRACEABILITY.md)
+Source: [`docs/requirements/decisions/ADR-OFT-TRACEABILITY.md`](https://github.com/Mkots/elx/blob/2f638ae93d6b7b1212cb15bf001c65030b6a8005/docs/requirements/decisions/ADR-OFT-TRACEABILITY.md)

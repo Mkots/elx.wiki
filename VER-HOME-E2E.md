@@ -32,4 +32,4 @@ Covers home page rendering and start button navigation in a real browser against
 
 ---
 
-Source: [`docs/requirements/verifications/VER-HOME-E2E.md`](https://github.com/Mkots/elx/blob/4e0cf7db21dc21cb04bc784f288474bf92b255fe/docs/requirements/verifications/VER-HOME-E2E.md)
+Source: [`docs/requirements/verifications/VER-HOME-E2E.md`](https://github.com/Mkots/elx/blob/2f638ae93d6b7b1212cb15bf001c65030b6a8005/docs/requirements/verifications/VER-HOME-E2E.md)
