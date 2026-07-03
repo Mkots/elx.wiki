@@ -24,6 +24,12 @@ offline-generated question bank (PostgreSQL), minimal client JavaScript.
 - [Requirements Index](Requirements-SARA) — SARA-managed requirements with
   traceability
 
+## Offline Tooling
+
+- [Word List Scripts](https://github.com/Mkots/elx/blob/main/scripts/README.md)
+  — `clean.ts` -> `enrich.ts` pipeline for preparing the LexTALE word bank from
+  CSV word lists
+
 ## Documentation
 
 ### [Roadmap](Roadmap)
@@ -102,4 +108,4 @@ sara query REQ-WORD-SELECTION # item relations
 
 ---
 
-Source: [`docs/Home.md`](https://github.com/Mkots/elx/blob/2f638ae93d6b7b1212cb15bf001c65030b6a8005/docs/Home.md)
+Source: [`docs/Home.md`](https://github.com/Mkots/elx/blob/d4f9cf7f4e5b1c60b01d6e024f2df49f9ad8b93b/docs/Home.md)
