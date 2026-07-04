@@ -29,4 +29,4 @@ An advanced stage for distinguishing subtle shades of meaning in context.
 
 ---
 
-Source: [`docs/roadmap/06-semantic-usage.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/roadmap/06-semantic-usage.md)
+Source: [`docs/roadmap/06-semantic-usage.md`](https://github.com/Mkots/elx/blob/3910fc63017984eaaa46dacfd37629802c5d9977/docs/roadmap/06-semantic-usage.md)

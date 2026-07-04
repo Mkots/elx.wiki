@@ -28,4 +28,4 @@ An optional challenge stage that verifies a deeper understanding of words
 
 ---
 
-Source: [`docs/roadmap/03-synonyms-antonyms.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/roadmap/03-synonyms-antonyms.md)
+Source: [`docs/roadmap/03-synonyms-antonyms.md`](https://github.com/Mkots/elx/blob/3910fc63017984eaaa46dacfd37629802c5d9977/docs/roadmap/03-synonyms-antonyms.md)

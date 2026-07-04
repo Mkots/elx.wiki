@@ -33,4 +33,4 @@ Covers the HTTP endpoint and logic of the final test results page against
 
 ---
 
-Source: [`docs/requirements/verifications/VER-RESULT-ROUTE.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/requirements/verifications/VER-RESULT-ROUTE.md)
+Source: [`docs/requirements/verifications/VER-RESULT-ROUTE.md`](https://github.com/Mkots/elx/blob/3910fc63017984eaaa46dacfd37629802c5d9977/docs/requirements/verifications/VER-RESULT-ROUTE.md)

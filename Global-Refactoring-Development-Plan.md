@@ -425,4 +425,4 @@ retention = indefinite (Decision 11); rate limiting = in-memory until scaling
 
 ---
 
-Source: [`docs/plans/global-refactoring-dev-plan.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/plans/global-refactoring-dev-plan.md)
+Source: [`docs/plans/global-refactoring-dev-plan.md`](https://github.com/Mkots/elx/blob/3910fc63017984eaaa46dacfd37629802c5d9977/docs/plans/global-refactoring-dev-plan.md)

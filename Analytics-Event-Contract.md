@@ -36,4 +36,4 @@ Every event carries:
 
 ---
 
-Source: [`docs/tech-details/analytics.md`](https://github.com/Mkots/elx/blob/d43377f418b9fcb3ab2c6b96569b24463193b987/docs/tech-details/analytics.md)
+Source: [`docs/tech-details/analytics.md`](https://github.com/Mkots/elx/blob/3910fc63017984eaaa46dacfd37629802c5d9977/docs/tech-details/analytics.md)
