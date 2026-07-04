@@ -4,13 +4,13 @@
 
 - ID: `VER-SEED-MEANINGS`
 - Type: `verification`
-- Verifies: [REQ-MEANING](REQ-MEANING), [REQ-QUESTION-BANK](REQ-QUESTION-BANK)
+- Verifies: [REQ-MEANING-SEEDS](REQ-MEANING-SEEDS), [REQ-QUESTION-BANK](REQ-QUESTION-BANK)
 
 Covers the `seed:meanings` seeder against
-[REQ-MEANING](REQ-MEANING) (a short definition prompt with
-four words and exactly one correct match, chosen to fit the detected vocabulary
-level) and [REQ-QUESTION-BANK](REQ-QUESTION-BANK) (offline
-dictionary sourcing and idempotency).
+[REQ-MEANING-SEEDS](REQ-MEANING-SEEDS) (a short definition
+prompt with four words and exactly one correct match, chosen to fit the detected
+vocabulary level) and [REQ-QUESTION-BANK](REQ-QUESTION-BANK)
+(offline dictionary sourcing and idempotency).
 
 ## Code under verification
 
@@ -49,4 +49,4 @@ dictionary sourcing and idempotency).
 
 ---
 
-Source: [`docs/requirements/verifications/VER-SEED-MEANINGS.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/requirements/verifications/VER-SEED-MEANINGS.md)
+Source: [`docs/requirements/verifications/VER-SEED-MEANINGS.md`](https://github.com/Mkots/elx/blob/987c426ba0a4b2e204770ebfcfff8834b3c3ddf1/docs/requirements/verifications/VER-SEED-MEANINGS.md)

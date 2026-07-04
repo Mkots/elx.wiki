@@ -5,15 +5,15 @@ stages. Each stage builds on the previous one.
 
 ## Overview
 
-| Stage                           | Name                        | Status      |
-| ------------------------------- | --------------------------- | ----------- |
-| [0](Stage-0-Question-Bank)         | Offline Database Seeding    | Implemented |
-| [1](Stage-1-Core-LexTALE)         | Core LexTALE Word Selection | Implemented |
-| [2](Stage-2-Verification-and-Scoring) | Verification and Scoring    | Implemented |
-| [3](Stage-3-Synonyms-and-Antonyms)    | Synonyms and Antonyms       | Implemented |
-| [4](Stage-4-Contextual-Spelling)             | Contextual Spelling         | Implemented |
-| [5](Stage-5-Meaning)              | Meaning (Definitions)       | Implemented |
-| [6](Stage-6-Semantic-Usage)       | Semantic Usage              | Deferred    |
+| Stage                           | Name                        | Status                                        |
+| ------------------------------- | --------------------------- | --------------------------------------------- |
+| [0](Stage-0-Question-Bank)         | Offline Database Seeding    | Implemented                                   |
+| [1](Stage-1-Core-LexTALE)         | Core LexTALE Word Selection | Implemented                                   |
+| [2](Stage-2-Verification-and-Scoring) | Verification and Scoring    | Implemented                                   |
+| [3](Stage-3-Synonyms-and-Antonyms)    | Synonyms and Antonyms       | authoring: implemented / user-facing: planned |
+| [4](Stage-4-Contextual-Spelling)             | Contextual Spelling         | authoring: implemented / user-facing: planned |
+| [5](Stage-5-Meaning)              | Meaning (Definitions)       | authoring: implemented / user-facing: planned |
+| [6](Stage-6-Semantic-Usage)       | Semantic Usage              | Deferred                                      |
 
 ## Stage Dependencies
 
@@ -30,11 +30,11 @@ Stage 0 (Data Seeding)
 ## Core vs Optional
 
 - **Stages 1-2** form the core LexTALE test — all users complete these.
-- **Stages 3-5** are optional challenge stages users can attempt after the core
-  test.
+- **Stages 3-5** are planned optional challenge stages users can attempt after
+  the core test.
 - **Stage 6** is frozen pending research into automatic semantic distractor
   generation.
 
 ---
 
-Source: [`docs/roadmap/index.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/roadmap/index.md)
+Source: [`docs/roadmap/index.md`](https://github.com/Mkots/elx/blob/987c426ba0a4b2e204770ebfcfff8834b3c3ddf1/docs/roadmap/index.md)

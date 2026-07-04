@@ -16,12 +16,15 @@ Markdown file with YAML frontmatter, managed by [SARA](Requirements-SARA).
 
 ### Optional Challenges
 
-| ID                                                | Name                            | Status       |
-| ------------------------------------------------- | ------------------------------- | ------------ |
-| [REQ-SYNONYMS-ANTONYMS](REQ-SYNONYMS-ANTONYMS) | Synonyms and antonyms challenge | accepted     |
-| [REQ-SPELLING](REQ-SPELLING)                   | Contextual spelling challenge   | accepted     |
-| [REQ-MEANING](REQ-MEANING)                     | Meaning challenge (definitions) | accepted     |
-| [REQ-SEMANTIC-USAGE](REQ-SEMANTIC-USAGE)       | Semantic usage challenge        | **deferred** |
+| ID                                                            | Name                                      | Status       |
+| ------------------------------------------------------------- | ----------------------------------------- | ------------ |
+| [REQ-SYNONYMS-ANTONYMS-SEEDS](REQ-SYNONYMS-ANTONYMS-SEEDS) | Synonyms and antonyms challenge (seeding) | accepted     |
+| [REQ-SYNONYMS-ANTONYMS](REQ-SYNONYMS-ANTONYMS)             | Synonyms and antonyms challenge (user)    | **deferred** |
+| [REQ-SPELLING-SEEDS](REQ-SPELLING-SEEDS)                   | Contextual spelling challenge (seeding)   | accepted     |
+| [REQ-SPELLING](REQ-SPELLING)                               | Contextual spelling challenge (user)      | **deferred** |
+| [REQ-MEANING-SEEDS](REQ-MEANING-SEEDS)                     | Meaning challenge (seeding)               | accepted     |
+| [REQ-MEANING](REQ-MEANING)                                 | Meaning challenge (user)                  | **deferred** |
+| [REQ-SEMANTIC-USAGE](REQ-SEMANTIC-USAGE)                   | Semantic usage challenge                  | **deferred** |
 
 ### Data and Infrastructure
 
@@ -37,4 +40,4 @@ Markdown file with YAML frontmatter, managed by [SARA](Requirements-SARA).
 
 ---
 
-Source: [`docs/requirements/requirements/index.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/requirements/requirements/index.md)
+Source: [`docs/requirements/requirements/index.md`](https://github.com/Mkots/elx/blob/987c426ba0a4b2e204770ebfcfff8834b3c3ddf1/docs/requirements/requirements/index.md)

@@ -5,12 +5,12 @@ to one or more requirements via the `verifies` relation.
 
 ## Seed Data Verifications
 
-| ID                                        | Name                                      | Verifies                        | Code                       |
-| ----------------------------------------- | ----------------------------------------- | ------------------------------- | -------------------------- |
-| [VER-SEED-WORDS](VER-SEED-WORDS)       | seed:words quality and idempotency        | REQ-QUESTION-BANK               | `scripts/seed_words.ts`    |
-| [VER-SEED-SYNONYMS](VER-SEED-SYNONYMS) | seed:synonyms distractors and idempotency | REQ-QUESTION-BANK               | `scripts/seed_synonyms.ts` |
-| [VER-SEED-SPELLING](VER-SEED-SPELLING) | seed:spelling sentences and distractors   | REQ-SPELLING, REQ-QUESTION-BANK | `scripts/seed_spelling.ts` |
-| [VER-SEED-MEANINGS](VER-SEED-MEANINGS) | seed:meanings definitions and distractors | REQ-MEANING, REQ-QUESTION-BANK  | `scripts/seed_meanings.ts` |
+| ID                                        | Name                                      | Verifies                                       | Code                       |
+| ----------------------------------------- | ----------------------------------------- | ---------------------------------------------- | -------------------------- |
+| [VER-SEED-WORDS](VER-SEED-WORDS)       | seed:words quality and idempotency        | REQ-QUESTION-BANK                              | `scripts/seed_words.ts`    |
+| [VER-SEED-SYNONYMS](VER-SEED-SYNONYMS) | seed:synonyms distractors and idempotency | REQ-SYNONYMS-ANTONYMS-SEEDS, REQ-QUESTION-BANK | `scripts/seed_synonyms.ts` |
+| [VER-SEED-SPELLING](VER-SEED-SPELLING) | seed:spelling sentences and distractors   | REQ-SPELLING-SEEDS, REQ-QUESTION-BANK          | `scripts/seed_spelling.ts` |
+| [VER-SEED-MEANINGS](VER-SEED-MEANINGS) | seed:meanings definitions and distractors | REQ-MEANING-SEEDS, REQ-QUESTION-BANK           | `scripts/seed_meanings.ts` |
 
 ## Application Route & Logic Verifications
 
@@ -43,4 +43,4 @@ excluded from mandatory coverage.
 
 ---
 
-Source: [`docs/requirements/verifications/index.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/requirements/verifications/index.md)
+Source: [`docs/requirements/verifications/index.md`](https://github.com/Mkots/elx/blob/987c426ba0a4b2e204770ebfcfff8834b3c3ddf1/docs/requirements/verifications/index.md)

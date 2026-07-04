@@ -4,12 +4,12 @@
 
 - ID: `VER-SEED-SPELLING`
 - Type: `verification`
-- Verifies: [REQ-SPELLING](REQ-SPELLING), [REQ-QUESTION-BANK](REQ-QUESTION-BANK)
+- Verifies: [REQ-SPELLING-SEEDS](REQ-SPELLING-SEEDS), [REQ-QUESTION-BANK](REQ-QUESTION-BANK)
 
 Covers the `seed:spelling` seeder against
-[REQ-SPELLING](REQ-SPELLING) (a context sentence with a
-single gap and four phonetically similar options, exactly one correct) and
-[REQ-QUESTION-BANK](REQ-QUESTION-BANK) (offline Datamuse
+[REQ-SPELLING-SEEDS](REQ-SPELLING-SEEDS) (a context sentence
+with a single gap and four phonetically similar options, exactly one correct)
+and [REQ-QUESTION-BANK](REQ-QUESTION-BANK) (offline Datamuse
 sourcing and idempotency).
 
 ## Code under verification
@@ -46,4 +46,4 @@ sourcing and idempotency).
 
 ---
 
-Source: [`docs/requirements/verifications/VER-SEED-SPELLING.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/requirements/verifications/VER-SEED-SPELLING.md)
+Source: [`docs/requirements/verifications/VER-SEED-SPELLING.md`](https://github.com/Mkots/elx/blob/987c426ba0a4b2e204770ebfcfff8834b3c3ddf1/docs/requirements/verifications/VER-SEED-SPELLING.md)

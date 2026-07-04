@@ -2,7 +2,8 @@
 
 ## Description
 
-An optional stage that verifies a deeper understanding of words.
+An optional challenge stage that verifies a deeper understanding of words
+(currently authoring-only, user-facing is planned).
 
 ## Requirements
 
@@ -22,7 +23,9 @@ An optional stage that verifies a deeper understanding of words.
 - Generate distractors.
 - **Generate the question bank offline** (see [Stage 0](Stage-0-Question-Bank),
   script `seed:synonyms`). Runtime only performs `SELECT` queries.
+- Note: The user-facing synonyms/antonyms challenge stage is planned for a
+  future phase and not yet implemented.
 
 ---
 
-Source: [`docs/roadmap/03-synonyms-antonyms.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/roadmap/03-synonyms-antonyms.md)
+Source: [`docs/roadmap/03-synonyms-antonyms.md`](https://github.com/Mkots/elx/blob/987c426ba0a4b2e204770ebfcfff8834b3c3ddf1/docs/roadmap/03-synonyms-antonyms.md)

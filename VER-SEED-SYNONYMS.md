@@ -4,13 +4,13 @@
 
 - ID: `VER-SEED-SYNONYMS`
 - Type: `verification`
-- Verifies: [REQ-QUESTION-BANK](REQ-QUESTION-BANK)
+- Verifies: [REQ-SYNONYMS-ANTONYMS-SEEDS](REQ-SYNONYMS-ANTONYMS-SEEDS), [REQ-QUESTION-BANK](REQ-QUESTION-BANK)
 
 Covers the `seed:synonyms` seeder against
 [REQ-QUESTION-BANK](REQ-QUESTION-BANK) (offline Datamuse
 sourcing, one unambiguous answer with distractors, and idempotency). The runtime
 challenge it feeds is specified by
-[REQ-SYNONYMS-ANTONYMS](REQ-SYNONYMS-ANTONYMS).
+[REQ-SYNONYMS-ANTONYMS-SEEDS](REQ-SYNONYMS-ANTONYMS-SEEDS).
 
 ## Code under verification
 
@@ -42,4 +42,4 @@ challenge it feeds is specified by
 
 ---
 
-Source: [`docs/requirements/verifications/VER-SEED-SYNONYMS.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/requirements/verifications/VER-SEED-SYNONYMS.md)
+Source: [`docs/requirements/verifications/VER-SEED-SYNONYMS.md`](https://github.com/Mkots/elx/blob/987c426ba0a4b2e204770ebfcfff8834b3c3ddf1/docs/requirements/verifications/VER-SEED-SYNONYMS.md)
