@@ -42,4 +42,4 @@ runtime dependencies and works with ordinary Markdown files. It supersedes
 
 ---
 
-Source: [`docs/requirements/decisions/ADR-TEST-TRACEABILITY.md`](https://github.com/Mkots/elx/blob/d51f548b26b200949da1b402c3e3c204e9162c40/docs/requirements/decisions/ADR-TEST-TRACEABILITY.md)
+Source: [`docs/requirements/decisions/ADR-TEST-TRACEABILITY.md`](https://github.com/Mkots/elx/blob/fbd18434ab1170da8833c5872415f32e149562e4/docs/requirements/decisions/ADR-TEST-TRACEABILITY.md)
