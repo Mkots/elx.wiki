@@ -108,4 +108,4 @@ sara query REQ-WORD-SELECTION # item relations
 
 ---
 
-Source: [`docs/Home.md`](https://github.com/Mkots/elx/blob/d4f9cf7f4e5b1c60b01d6e024f2df49f9ad8b93b/docs/Home.md)
+Source: [`docs/Home.md`](https://github.com/Mkots/elx/blob/d51f548b26b200949da1b402c3e3c204e9162c40/docs/Home.md)
