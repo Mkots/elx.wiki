@@ -10,6 +10,7 @@ Architecture, infrastructure, and tooling documentation for the ELX project.
 | [Operations Stack](Operations-Stack) | Deployment, CI/CD, hosting, Docker Compose, observability                |
 | [Test Stack](Test-Stack)      | Testing pyramid: deno test, Playwright E2E, SARA traceability            |
 | [Enrichment Pipeline](Vocabulary-Enrichment-Pipeline-Enrichers)   | Offline pipeline: data cleaning, semantic & phonetic distractors, gaps   |
+| [Analytics Contract](Analytics-Event-Contract)    | GTM consent mode and `dataLayer` event contract                          |
 
 ## Architecture Summary
 
@@ -31,4 +32,4 @@ Architecture, infrastructure, and tooling documentation for the ELX project.
 
 ---
 
-Source: [`docs/tech-details/index.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/tech-details/index.md)
+Source: [`docs/tech-details/index.md`](https://github.com/Mkots/elx/blob/d43377f418b9fcb3ab2c6b96569b24463193b987/docs/tech-details/index.md)
