@@ -36,4 +36,4 @@ Sources: `roadmap/` and `tech-details/`.
 
 ---
 
-Source: [`docs/requirements/solutions/SOL-LEXTALE.md`](https://github.com/Mkots/elx/blob/fbd18434ab1170da8833c5872415f32e149562e4/docs/requirements/solutions/SOL-LEXTALE.md)
+Source: [`docs/requirements/solutions/SOL-LEXTALE.md`](https://github.com/Mkots/elx/blob/6d2d5e48e70565987a8155c4f9d5716ced705122/docs/requirements/solutions/SOL-LEXTALE.md)

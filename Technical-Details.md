@@ -9,6 +9,7 @@ Architecture, infrastructure, and tooling documentation for the ELX project.
 | [Technology Stack](Technology-Stack)     | Core architecture: Deno + Hono SSR/MPA, Deno KV, PostgreSQL, Drizzle ORM |
 | [Operations Stack](Operations-Stack) | Deployment, CI/CD, hosting, Docker Compose, observability                |
 | [Test Stack](Test-Stack)      | Testing pyramid: deno test, Playwright E2E, SARA traceability            |
+| [Enrichment Pipeline](Vocabulary-Enrichment-Pipeline-Enrichers)   | Offline pipeline: data cleaning, semantic & phonetic distractors, gaps   |
 
 ## Architecture Summary
 
@@ -30,4 +31,4 @@ Architecture, infrastructure, and tooling documentation for the ELX project.
 
 ---
 
-Source: [`docs/tech-details/index.md`](https://github.com/Mkots/elx/blob/fbd18434ab1170da8833c5872415f32e149562e4/docs/tech-details/index.md)
+Source: [`docs/tech-details/index.md`](https://github.com/Mkots/elx/blob/6d2d5e48e70565987a8155c4f9d5716ced705122/docs/tech-details/index.md)

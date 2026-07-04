@@ -1,3 +1,3 @@
 ---
-Generated from [`docs/`](https://github.com/Mkots/elx/tree/fbd18434ab1170da8833c5872415f32e149562e4/docs) in [`Mkots/elx`](https://github.com/Mkots/elx/tree/fbd18434ab1170da8833c5872415f32e149562e4).
-Source revision: `fbd18434ab11`.
+Generated from [`docs/`](https://github.com/Mkots/elx/tree/6d2d5e48e70565987a8155c4f9d5716ced705122/docs) in [`Mkots/elx`](https://github.com/Mkots/elx/tree/6d2d5e48e70565987a8155c4f9d5716ced705122).
+Source revision: `6d2d5e48e705`.
