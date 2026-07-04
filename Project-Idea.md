@@ -37,4 +37,4 @@ It is still unclear how to generate suitable sentences and answer options.
 
 ---
 
-Source: [`docs/idea.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/idea.md)
+Source: [`docs/idea.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/idea.md)

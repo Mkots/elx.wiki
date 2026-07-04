@@ -19,4 +19,4 @@ Prepare the synonyms, antonyms and distractors offline through
 
 ---
 
-Source: [`docs/requirements/requirements/REQ-SYNONYMS-ANTONYMS-SEEDS.md`](https://github.com/Mkots/elx/blob/987c426ba0a4b2e204770ebfcfff8834b3c3ddf1/docs/requirements/requirements/REQ-SYNONYMS-ANTONYMS-SEEDS.md)
+Source: [`docs/requirements/requirements/REQ-SYNONYMS-ANTONYMS-SEEDS.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/requirements/requirements/REQ-SYNONYMS-ANTONYMS-SEEDS.md)

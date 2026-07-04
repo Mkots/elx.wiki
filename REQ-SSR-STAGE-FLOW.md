@@ -31,4 +31,4 @@ Justification: [ADR-SSR-ARCHITECTURE](ADR-SSR-ARCHITECTURE).
 
 ---
 
-Source: [`docs/requirements/requirements/REQ-SSR-STAGE-FLOW.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/requirements/requirements/REQ-SSR-STAGE-FLOW.md)
+Source: [`docs/requirements/requirements/REQ-SSR-STAGE-FLOW.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/requirements/requirements/REQ-SSR-STAGE-FLOW.md)

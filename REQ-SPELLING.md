@@ -21,4 +21,4 @@ database seeding and authoring support are active; see
 
 ---
 
-Source: [`docs/requirements/requirements/REQ-SPELLING.md`](https://github.com/Mkots/elx/blob/987c426ba0a4b2e204770ebfcfff8834b3c3ddf1/docs/requirements/requirements/REQ-SPELLING.md)
+Source: [`docs/requirements/requirements/REQ-SPELLING.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/requirements/requirements/REQ-SPELLING.md)

@@ -4,7 +4,7 @@
 
 - ID: `ADR-SESSION-STORE`
 - Type: `decision`
-- Status: `accepted`
+- Status: `superseded`
 - Justifies: [REQ-SESSION-STATE](REQ-SESSION-STATE)
 
 ## Context
@@ -26,6 +26,11 @@ instance. Store the KV file on a persistent path that survives redeployments.
 - **-** Sessions cannot scale horizontally. Moving beyond one instance will
   require a separate KV backend, which is deliberately deferred for the MVP.
 
+## Superseded
+
+Superseded by [ADR-SESSION-STORE-POSTGRES](ADR-SESSION-STORE-POSTGRES), which
+consolidates test and admin session state in PostgreSQL.
+
 ---
 
-Source: [`docs/requirements/decisions/ADR-SESSION-STORE.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/requirements/decisions/ADR-SESSION-STORE.md)
+Source: [`docs/requirements/decisions/ADR-SESSION-STORE.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/requirements/decisions/ADR-SESSION-STORE.md)

@@ -1,33 +1,35 @@
-# Session State (Deno KV)
+# Session State (PostgreSQL)
 
 ## Metadata
 
 - ID: `REQ-SESSION-STATE`
 - Type: `requirement`
 - Status: `accepted`
-- Specification: The system SHALL bind each test run to a sessionId cookie and SHALL store intermediate progress (selected words, partial scores) in Deno KV, whose backing file MUST live on a persistent path that survives redeploys.
+- Specification: The system SHALL bind each test run to a sessionId cookie and SHALL store intermediate progress and final scores in PostgreSQL so session state survives redeploys and remains queryable with the rest of the test data.
 - Refines: [SOL-LEXTALE](SOL-LEXTALE)
 - Depends on: [REQ-DEPLOYMENT](REQ-DEPLOYMENT)
 
 Sources: [`tech-details/tech-stack.md`](Technology-Stack),
 [`tech-details/ops-tech-stack.md`](Operations-Stack).
-Justification: [ADR-SESSION-STORE](ADR-SESSION-STORE).
+Justification: [ADR-SESSION-STORE](ADR-SESSION-STORE). Current
+decision:
+[ADR-SESSION-STORE-POSTGRES](ADR-SESSION-STORE-POSTGRES).
 
 ## Requirements
 
 1. **Session identification:** store `sessionId` in a cookie and use it to
    restore state between requests.
-2. **Progress storage:** store selected words and partial scores in Deno KV
-   under the `sessionId`.
-3. **Persistence:** in the single-instance deployment with Deno KV's SQLite
-   backend, place the KV file on a persistent bind mount or volume outside the
-   container so it survives redeployments; see
+2. **Progress storage:** store selected words, per-item answers, partial state,
+   final scores, and truthfulness under the `sessionId` in PostgreSQL.
+3. **Persistence:** public test sessions and admin sessions SHALL survive
+   redeployments through PostgreSQL persistence; see
    [REQ-DEPLOYMENT](REQ-DEPLOYMENT).
 
 ## Acceptance Criteria
 
 - A redeployment does not reset active sessions.
+- Admin sessions expire according to their database `expires_at` timestamp.
 
 ---
 
-Source: [`docs/requirements/requirements/REQ-SESSION-STATE.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/requirements/requirements/REQ-SESSION-STATE.md)
+Source: [`docs/requirements/requirements/REQ-SESSION-STATE.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/requirements/requirements/REQ-SESSION-STATE.md)

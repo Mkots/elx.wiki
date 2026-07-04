@@ -20,7 +20,7 @@ traceability without heavy dependencies. Source:
 - **Unit/Integration:** built-in `deno test` with `@std/assert`,
   `@std/testing/mock`, `@std/testing/snapshot`, and `deno coverage`.
 - **Routes:** Hono `app.request()` without starting a server; use
-  `Deno.openKv(":memory:")` with Testcontainers/Postgres for state and
+  PostgreSQL-backed session helpers with Testcontainers/Postgres for state and
   `deno-dom` for HTML.
 - **E2E:** Playwright against a running server.
 - **Traceability:** **SARA** (Rust CLI), with requirements stored as Markdown
@@ -42,4 +42,4 @@ runtime dependencies and works with ordinary Markdown files. It supersedes
 
 ---
 
-Source: [`docs/requirements/decisions/ADR-TEST-TRACEABILITY.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/requirements/decisions/ADR-TEST-TRACEABILITY.md)
+Source: [`docs/requirements/decisions/ADR-TEST-TRACEABILITY.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/requirements/decisions/ADR-TEST-TRACEABILITY.md)

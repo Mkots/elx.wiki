@@ -5,21 +5,22 @@ ADR with context, decision, and consequences.
 
 ## Active Decisions
 
-| ID                                                        | Decision                                               | Justifies                                      |
-| --------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------- |
-| [ADR-DATABASE](ADR-DATABASE)                           | PostgreSQL + Drizzle ORM                               | REQ-DATA-PERSISTENCE                           |
-| [ADR-HOSTING](ADR-HOSTING)                             | One DigitalOcean Droplet + Docker Compose              | REQ-DEPLOYMENT, REQ-BACKUPS, REQ-OBSERVABILITY |
-| [ADR-OFFLINE-QUESTION-BANK](ADR-OFFLINE-QUESTION-BANK) | Offline question bank generation, read-only at runtime | REQ-QUESTION-BANK, REQ-DATA-PERSISTENCE        |
-| [ADR-SESSION-STORE](ADR-SESSION-STORE)                 | Session storage: Deno KV                               | REQ-SESSION-STATE                              |
-| [ADR-SSR-ARCHITECTURE](ADR-SSR-ARCHITECTURE)           | Deno + Hono, SSR/MPA instead of SPA                    | REQ-SSR-STAGE-FLOW, REQ-VERIFICATION-SCORING   |
-| [ADR-TEST-TRACEABILITY](ADR-TEST-TRACEABILITY)         | deno test + Playwright + SARA                          | REQ-QUALITY-GATES                              |
+| ID                                                          | Decision                                               | Justifies                                      |
+| ----------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------- |
+| [ADR-DATABASE](ADR-DATABASE)                             | PostgreSQL + Drizzle ORM                               | REQ-DATA-PERSISTENCE                           |
+| [ADR-HOSTING](ADR-HOSTING)                               | One DigitalOcean Droplet + Docker Compose              | REQ-DEPLOYMENT, REQ-BACKUPS, REQ-OBSERVABILITY |
+| [ADR-OFFLINE-QUESTION-BANK](ADR-OFFLINE-QUESTION-BANK)   | Offline question bank generation, read-only at runtime | REQ-QUESTION-BANK, REQ-DATA-PERSISTENCE        |
+| [ADR-SESSION-STORE-POSTGRES](ADR-SESSION-STORE-POSTGRES) | Session storage: PostgreSQL                            | REQ-SESSION-STATE                              |
+| [ADR-SSR-ARCHITECTURE](ADR-SSR-ARCHITECTURE)             | Deno + Hono, SSR/MPA instead of SPA                    | REQ-SSR-STAGE-FLOW, REQ-VERIFICATION-SCORING   |
+| [ADR-TEST-TRACEABILITY](ADR-TEST-TRACEABILITY)           | deno test + Playwright + SARA                          | REQ-QUALITY-GATES                              |
 
 ## Superseded
 
-| ID                                              | Decision                       | Superseded By         |
-| ----------------------------------------------- | ------------------------------ | --------------------- |
-| [ADR-OFT-TRACEABILITY](ADR-OFT-TRACEABILITY) | OpenFastTrace for traceability | ADR-TEST-TRACEABILITY |
+| ID                                              | Decision                       | Superseded By              |
+| ----------------------------------------------- | ------------------------------ | -------------------------- |
+| [ADR-OFT-TRACEABILITY](ADR-OFT-TRACEABILITY) | OpenFastTrace for traceability | ADR-TEST-TRACEABILITY      |
+| [ADR-SESSION-STORE](ADR-SESSION-STORE)       | Session storage: Deno KV       | ADR-SESSION-STORE-POSTGRES |
 
 ---
 
-Source: [`docs/requirements/decisions/index.md`](https://github.com/Mkots/elx/blob/889e980415893329b2f8f7591e4e2530fab92778/docs/requirements/decisions/index.md)
+Source: [`docs/requirements/decisions/index.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/requirements/decisions/index.md)

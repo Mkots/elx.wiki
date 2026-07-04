@@ -12,7 +12,7 @@ Markdown file with YAML frontmatter, managed by [SARA](Requirements-SARA).
 | [REQ-WORD-SELECTION](REQ-WORD-SELECTION)             | Core LexTALE word selection  | accepted |
 | [REQ-VERIFICATION-SCORING](REQ-VERIFICATION-SCORING) | Verification and scoring     | accepted |
 | [REQ-SSR-STAGE-FLOW](REQ-SSR-STAGE-FLOW)             | SSR rendering and stage flow | accepted |
-| [REQ-SESSION-STATE](REQ-SESSION-STATE)               | Session state (Deno KV)      | accepted |
+| [REQ-SESSION-STATE](REQ-SESSION-STATE)               | Session state (PostgreSQL)   | accepted |
 
 ### Optional Challenges
 
@@ -40,4 +40,4 @@ Markdown file with YAML frontmatter, managed by [SARA](Requirements-SARA).
 
 ---
 
-Source: [`docs/requirements/requirements/index.md`](https://github.com/Mkots/elx/blob/987c426ba0a4b2e204770ebfcfff8834b3c3ddf1/docs/requirements/requirements/index.md)
+Source: [`docs/requirements/requirements/index.md`](https://github.com/Mkots/elx/blob/478117ceef37ece0fda7a5dce7dbe1b71e656e5c/docs/requirements/requirements/index.md)
