@@ -79,12 +79,13 @@ alongside the calculated vocabulary size.
 - **Context**:
   [ResultPage](file:///Users/vitalijkomarov/dev/tmp/elx/ui/pages/ResultPage.tsx#L17-L71),
   `routes/result.ts`, and
-  [app.css](file:///Users/vitalijkomarov/dev/tmp/elx/static/app.css#L256-L300).
+  [result.css](file:///Users/vitalijkomarov/dev/tmp/elx/static/css/result.css).
 - **Deliverable**:
   1. Update `routes/result.ts` to compute or pass the CEFR level to the page.
   2. Render the CEFR level badge in `ui/pages/ResultPage.tsx` with
      `data-testid="cefr-level"`.
-  3. Add styling for `.result-cefr-badge` and `.cefr-val` in `static/app.css`.
+  3. Add styling for `.result-cefr-badge` and `.cefr-val` in
+     `static/css/result.css`.
 - **Acceptance criteria**:
   - Results page displays the CEFR level badge.
   - `deno test tests/result_route_test.ts` is updated to check for
@@ -124,4 +125,4 @@ alongside the calculated vocabulary size.
 
 ---
 
-Source: [`docs/plans/stage2-enrichment-and-vocab-cefr-dev-plan.md`](https://github.com/Mkots/elx/blob/d79d0076c76534450726f37d092df058e9a56d74/docs/plans/stage2-enrichment-and-vocab-cefr-dev-plan.md)
+Source: [`docs/plans/stage2-enrichment-and-vocab-cefr-dev-plan.md`](https://github.com/Mkots/elx/blob/4181548aff4de67caf5928b5642d58f703d79231/docs/plans/stage2-enrichment-and-vocab-cefr-dev-plan.md)

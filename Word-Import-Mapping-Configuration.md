@@ -164,4 +164,4 @@ difficulty integers (1-5) and mapping `Threshold` as the word's definition:
 
 ---
 
-Source: [`docs/import-config.md`](https://github.com/Mkots/elx/blob/d79d0076c76534450726f37d092df058e9a56d74/docs/import-config.md)
+Source: [`docs/import-config.md`](https://github.com/Mkots/elx/blob/4181548aff4de67caf5928b5642d58f703d79231/docs/import-config.md)

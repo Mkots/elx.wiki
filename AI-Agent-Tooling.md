@@ -95,4 +95,4 @@ If it fails, fix the docs — don't relax the test.
 
 ---
 
-Source: [`docs/tech-details/agent-tooling.md`](https://github.com/Mkots/elx/blob/31dbdda4fadedc3b8b4a5feb7c4cff2867bfad5e/docs/tech-details/agent-tooling.md)
+Source: [`docs/tech-details/agent-tooling.md`](https://github.com/Mkots/elx/blob/4181548aff4de67caf5928b5642d58f703d79231/docs/tech-details/agent-tooling.md)

@@ -41,4 +41,4 @@ Covers real browser interaction with Stage 2 and results viewing against
 
 ---
 
-Source: [`docs/requirements/verifications/VER-STAGE2-E2E.md`](https://github.com/Mkots/elx/blob/d79d0076c76534450726f37d092df058e9a56d74/docs/requirements/verifications/VER-STAGE2-E2E.md)
+Source: [`docs/requirements/verifications/VER-STAGE2-E2E.md`](https://github.com/Mkots/elx/blob/4181548aff4de67caf5928b5642d58f703d79231/docs/requirements/verifications/VER-STAGE2-E2E.md)

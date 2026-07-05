@@ -331,4 +331,4 @@ export type SnapshotQuestion =
 
 ---
 
-Source: [`docs/data-model.md`](https://github.com/Mkots/elx/blob/d79d0076c76534450726f37d092df058e9a56d74/docs/data-model.md)
+Source: [`docs/data-model.md`](https://github.com/Mkots/elx/blob/4181548aff4de67caf5928b5642d58f703d79231/docs/data-model.md)

@@ -35,4 +35,4 @@ Covers the HTTP endpoint and flow of the first stage of word selection against
 
 ---
 
-Source: [`docs/requirements/verifications/VER-STAGE1-ROUTE.md`](https://github.com/Mkots/elx/blob/d79d0076c76534450726f37d092df058e9a56d74/docs/requirements/verifications/VER-STAGE1-ROUTE.md)
+Source: [`docs/requirements/verifications/VER-STAGE1-ROUTE.md`](https://github.com/Mkots/elx/blob/4181548aff4de67caf5928b5642d58f703d79231/docs/requirements/verifications/VER-STAGE1-ROUTE.md)
