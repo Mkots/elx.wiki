@@ -11,6 +11,7 @@ Architecture, infrastructure, and tooling documentation for the ELX project.
 | [Test Stack](Test-Stack)      | Testing pyramid: deno test, Playwright E2E, SARA traceability            |
 | [Enrichment Pipeline](Vocabulary-Enrichment-Pipeline-Enrichers)   | Offline pipeline: data cleaning, semantic & phonetic distractors, gaps   |
 | [Analytics Contract](Analytics-Event-Contract)    | GTM consent mode and `dataLayer` event contract                          |
+| [AI Agent Tooling](AI-Agent-Tooling)  | AGENTS.md conventions, skills, Read-deny rules, docs freshness guard     |
 
 ## Architecture Summary
 
@@ -32,4 +33,4 @@ Architecture, infrastructure, and tooling documentation for the ELX project.
 
 ---
 
-Source: [`docs/tech-details/index.md`](https://github.com/Mkots/elx/blob/3910fc63017984eaaa46dacfd37629802c5d9977/docs/tech-details/index.md)
+Source: [`docs/tech-details/index.md`](https://github.com/Mkots/elx/blob/e3f4ebf5d8d24bdb0ee5c078f88920522046609d/docs/tech-details/index.md)
