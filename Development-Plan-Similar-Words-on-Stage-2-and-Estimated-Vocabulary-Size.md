@@ -156,4 +156,4 @@ to pass.
 
 ---
 
-Source: [`docs/plans/similar-words-vocab-estimation-dev-plan.md`](https://github.com/Mkots/elx/blob/08e11d20a4273d540c23def3a16444981b91cb34/docs/plans/similar-words-vocab-estimation-dev-plan.md)
+Source: [`docs/plans/similar-words-vocab-estimation-dev-plan.md`](https://github.com/Mkots/elx/blob/03cda429f25f138d162b6d005a44d7d782aa22dd/docs/plans/similar-words-vocab-estimation-dev-plan.md)
