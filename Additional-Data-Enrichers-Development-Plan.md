@@ -225,4 +225,4 @@ available) `synonyms`/`definition`.
 
 ---
 
-Source: [`docs/plans/enrichers-dev-plan.md`](https://github.com/Mkots/elx/blob/e3f4ebf5d8d24bdb0ee5c078f88920522046609d/docs/plans/enrichers-dev-plan.md)
+Source: [`docs/plans/enrichers-dev-plan.md`](https://github.com/Mkots/elx/blob/08e11d20a4273d540c23def3a16444981b91cb34/docs/plans/enrichers-dev-plan.md)
