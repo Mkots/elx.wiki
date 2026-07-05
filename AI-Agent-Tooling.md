@@ -49,7 +49,9 @@ Skills live in `.agents/skills/<name>/SKILL.md` with YAML frontmatter (`name:`,
 (and re-tokenized) every session, but is too situational for the always-loaded
 AGENTS.md:
 
-- `gh-issue-creator`, `gh-issue-solver` — issue/PR workflows
+- `gh-issue-creator`, `gh-issue-solver` — milestone-driven issue/PR workflows
+  (creator makes a milestone + its issues; solver implements every open issue in
+  a milestone)
 - `plan-brainstorm`, `incubate-idea` — idea → dev-plan pipelines
 - `local-e2e` — fresh-clone → green Playwright run, plus debugging checklist
 - `db-migration` — Drizzle schema-change workflow and its gotchas
@@ -93,4 +95,4 @@ If it fails, fix the docs — don't relax the test.
 
 ---
 
-Source: [`docs/tech-details/agent-tooling.md`](https://github.com/Mkots/elx/blob/d79d0076c76534450726f37d092df058e9a56d74/docs/tech-details/agent-tooling.md)
+Source: [`docs/tech-details/agent-tooling.md`](https://github.com/Mkots/elx/blob/31dbdda4fadedc3b8b4a5feb7c4cff2867bfad5e/docs/tech-details/agent-tooling.md)
