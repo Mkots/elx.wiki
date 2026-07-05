@@ -32,4 +32,4 @@ Covers sessionId extraction and cookie header assembly against
 
 ---
 
-Source: [`docs/requirements/verifications/VER-SESSION-STATE.md`](https://github.com/Mkots/elx/blob/03cda429f25f138d162b6d005a44d7d782aa22dd/docs/requirements/verifications/VER-SESSION-STATE.md)
+Source: [`docs/requirements/verifications/VER-SESSION-STATE.md`](https://github.com/Mkots/elx/blob/d79d0076c76534450726f37d092df058e9a56d74/docs/requirements/verifications/VER-SESSION-STATE.md)

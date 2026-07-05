@@ -69,6 +69,14 @@ It also verifies operation without JavaScript or with minimal Vanilla JS.
 - Run it against a started Deno server in a separate process, as E2E is already
   out of process.
 - Integrate it as a Node tool or through an `npm:` specifier in Deno.
+- E2E tests run in CI using a custom, slim Docker image
+  (`ghcr.io/mkots/elx-playwright:v1.61.0`).
+- This image is Chromium-only to minimize download sizes, setup overhead, and
+  build time in CI. It is based on the official Deno Debian image and installs
+  only the Playwright Chromium browser and its system dependencies.
+- The image is built and published to GHCR by
+  `.github/workflows/image-playwright.yaml` on changes to
+  `Dockerfile.playwright` or via manual dispatch.
 
 > **Alternative:** [Astral](https://github.com/lino-levan/astral) is a native
 > Deno browser driver similar to Puppeteer and does not require a Node bridge.
@@ -161,4 +169,4 @@ blocks CI.
 
 ---
 
-Source: [`docs/tech-details/test-tech-stack.md`](https://github.com/Mkots/elx/blob/03cda429f25f138d162b6d005a44d7d782aa22dd/docs/tech-details/test-tech-stack.md)
+Source: [`docs/tech-details/test-tech-stack.md`](https://github.com/Mkots/elx/blob/d79d0076c76534450726f37d092df058e9a56d74/docs/tech-details/test-tech-stack.md)

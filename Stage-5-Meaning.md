@@ -25,4 +25,4 @@ user-facing is planned).
 
 ---
 
-Source: [`docs/roadmap/05-meaning.md`](https://github.com/Mkots/elx/blob/03cda429f25f138d162b6d005a44d7d782aa22dd/docs/roadmap/05-meaning.md)
+Source: [`docs/roadmap/05-meaning.md`](https://github.com/Mkots/elx/blob/d79d0076c76534450726f37d092df058e9a56d74/docs/roadmap/05-meaning.md)
