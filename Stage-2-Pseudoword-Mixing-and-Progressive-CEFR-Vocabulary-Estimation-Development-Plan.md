@@ -125,4 +125,4 @@ alongside the calculated vocabulary size.
 
 ---
 
-Source: [`docs/plans/stage2-enrichment-and-vocab-cefr-dev-plan.md`](https://github.com/Mkots/elx/blob/4181548aff4de67caf5928b5642d58f703d79231/docs/plans/stage2-enrichment-and-vocab-cefr-dev-plan.md)
+Source: [`docs/plans/stage2-enrichment-and-vocab-cefr-dev-plan.md`](https://github.com/Mkots/elx/blob/c8e54832cee8c870eff2786b7c0ea7bf18719745/docs/plans/stage2-enrichment-and-vocab-cefr-dev-plan.md)
