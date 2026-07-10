@@ -221,4 +221,4 @@ extraction). Each phase should be a separate PR series with green CI.
 
 ---
 
-Source: [`docs/plans/global-refactoring-plan.md`](https://github.com/Mkots/elx/blob/c8e54832cee8c870eff2786b7c0ea7bf18719745/docs/plans/global-refactoring-plan.md)
+Source: [`docs/plans/global-refactoring-plan.md`](https://github.com/Mkots/elx/blob/b5ead6a66c1d5ea67d07f03046c29520ce9da851/docs/plans/global-refactoring-plan.md)
