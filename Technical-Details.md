@@ -33,4 +33,4 @@ Architecture, infrastructure, and tooling documentation for the ELX project.
 
 ---
 
-Source: [`docs/tech-details/index.md`](https://github.com/Mkots/elx/blob/b5ead6a66c1d5ea67d07f03046c29520ce9da851/docs/tech-details/index.md)
+Source: [`docs/tech-details/index.md`](https://github.com/Mkots/elx/blob/733e7c95c8539f3b8df23c78c4dfae0385c6a0a2/docs/tech-details/index.md)
